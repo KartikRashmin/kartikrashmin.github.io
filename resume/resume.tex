@@ -1,0 +1,322 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+% Source of truth for resume website (kartikrashmin.me).
+% Run scripts/update_site.py after editing -- see README.md.
+% Lines starting with "% website-" tweak only the website, not the PDF:
+%   % website-title: <heading used on the website for the next project>
+%   % website-education-meta: <prefix shown before the education location>
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{setspace}
+\usepackage{svg}
+\usepackage{tikz}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{simpleicons}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+    pdftitle={Kartik Rashmin - Resume},
+    pdfauthor={Kartik Rashmin},
+    pdfsubject={Professional Resume}
+}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+%\usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-2pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\setstretch{1.08}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Kartik Rashmin} \\ \vspace{1pt}
+    Vasai, Maharashtra \\ \vspace{6pt}
+
+    \small
+\raisebox{-0.1\height}\faPhone\ +91 96998 73897 ~
+\href{mailto:connect@kartikrashmin.me}
+{\raisebox{-0.2\height}\faEnvelope\ \underline{connect@kartikrashmin.me}} ~
+\href{https://linkedin.com/in/kartikrashmin}
+{\raisebox{-0.2\height}\faLinkedin\ \underline{in/kartikrashmin}} ~
+\href{https://github.com/KartikRashmin}
+{\raisebox{-0.2\height}\faGithub\ \underline{KartikRashmin}} ~
+\href{https://leetcode.com/u/KartikRashmin/}
+{\raisebox{-0.2\height}{\simpleicon{leetcode}} \underline{KartikRashmin}}
+    \vspace{-4pt}
+\end{center}
+
+    \vspace{-4pt}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+    \vspace{4pt}
+
+  \resumeSubHeadingListStart
+    % website-education-meta: 2024 – 2028, Mumbai University
+    \resumeSubheading
+      {Vidyavardhini College of Engineering and Technology (VCET)}{Expected: 2028}
+      {Bachelor of Engineering in Computer Engineering $|$ CGPA: 8.11/10}{Vasai, Maharashtra}
+          \vspace{1pt}
+
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+
+\vspace{4pt}
+
+\begin{tabular}{@{}l@{\hspace{1.5em}}l@{}}
+\textbf{Languages} &
+Java, JavaScript, TypeScript, SQL, C \\[2pt]
+
+\textbf{Backend} &
+Spring Boot, NestJS, REST APIs, JWT Authentication \\[2pt]
+
+\textbf{Frontend} &
+React, JavaScript, HTML/CSS \\[2pt]
+
+\textbf{Databases \& Tools} &
+PostgreSQL, MySQL, Redis, Git, Docker, Maven, Linux \\[2pt]
+
+\textbf{AI-Assisted Development} &
+Claude Code, Codex, GitHub Copilot \\
+\end{tabular}
+
+\vspace{2pt}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\vspace{4pt}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Tata Communications Limited}{June 2026 -- July 2026}
+{Project Trainee | MOVE Development Team $|$ \href{https://kartikrashmin.me/assets/documents/certificates/tata-communications-internship-completion.pdf}{\underline{Completion Certificate}}}{Mumbai (Vashi), Maharashtra}
+
+\resumeItemListStart
+\resumeItem{Developed \textbf{RESTful APIs} (GET, POST, PUT, DELETE) in \textbf{Java} and \textbf{Spring Boot} for enterprise MOVE services, using \textbf{Spring Data JPA} with \textbf{MySQL} for database access and CRUD operations.}
+
+\resumeItem{Integrated MOVE APIs with the Access Manager API by consuming its Token API and handling \textbf{JWT-based authentication} for downstream API communication.}
+
+\resumeItem{Wrote \textbf{JUnit} and \textbf{Mockito} tests for service and controller layers, and validated request handling, response formats, and edge cases using Postman.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+            \vspace{-10pt}
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-2pt}
+    \vspace{4pt}
+
+    \resumeSubHeadingListStart
+
+      % website-title: Saefr Photos – Private, Self-hosted Photo Gallery
+      \resumeProjectHeading
+          {\textbf{Saefr Photos} $|$ \emph{TypeScript, NestJS, PostgreSQL, Redis, BullMQ} $|$ \href{https://github.com/saefr-app/saefr-photos}{\underline{GitHub}} $|$ \href{https://saefr.app}{\underline{Product}} $|$ \href{https://demo.saefr.app}{\underline{Demo}} $|$ \href{https://docs.saefr.app}{\underline{Docs}}}{2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Architected and shipped \textbf{v0.1.0-alpha} of an open-source, self-hosted photo platform (\textbf{GHCR Docker Compose} behind a \textbf{Caddy} reverse proxy, isolated networking); \textbf{beta and v1.0} in active development.}
+            \resumeItem{Engineered \textbf{owner-scoped authorization}, \textbf{session/CSRF protection}, and strong-ETag (\texttt{If-Match}) concurrency preconditions across upload, trash, restore, and delete flows to prevent stale-state races.}
+            \resumeItem{Built an \textbf{async media pipeline} (Redis/BullMQ workers) for thumbnails and EXIF processing, backed by versioned \textbf{PostgreSQL} migrations and a \textbf{9-check CI pipeline} (unit, E2E, migrations, worker integration, Docker builds).}
+          \resumeItemListEnd
+          \vspace{-12pt}
+
+      \resumeProjectHeading
+          {\textbf{Ready Queue} -- \emph{Canteen Ordering \& Management System} $|$ \emph{Java, Spring Boot, React, PostgreSQL} $|$ \href{https://github.com/KartikRashmin/canteen-management}{\underline{GitHub}}}{2026}
+          \resumeItemListStart
+            \resumeItem{Built a full-stack canteen ordering system with \textbf{Spring Boot REST APIs} and a \textbf{React} frontend, secured with \textbf{JWT-based authentication} and \textbf{role-based access} for customer and admin roles.}
+            \resumeItem{Implemented \textbf{menu/inventory management} and \textbf{order and queue management}, with \textbf{order tracking} and \textbf{pickup confirmation} so customers can follow an order from placement to collection.}
+            \resumeItem{Designed a \textbf{PostgreSQL} schema for inventory, orders, and payment tracking with relational integrity.}
+          \resumeItemListEnd
+          \vspace{-12pt}
+
+      \resumeProjectHeading
+    {\textbf{LockedIn Browser Extension} $|
+    \emph{JavaScript, HTML/CSS} $|
+    \href{https://github.com/KartikRashmin/LockedIn-YT}{\underline{GitHub}} $|
+    \href{https://chromewebstore.google.com/detail/ddpdgiidmcljefnhnfpgndbdnimbhdgh?utm_source=item-share-cb}{\underline{Chrome Web Store}} $|
+    \href{https://addons.mozilla.org/en-US/firefox/addon/lockedin-yt/}{\underline{Firefox Add-ons}}
+    }{2025 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built and published an open-source \textbf{Chrome/Firefox extension} (\textbf{1,000+ users}) that removes distracting YouTube elements (Shorts, recommendations, feeds), with settings synced via \texttt{browser.storage}.}
+            \resumeItem{Handled YouTube's single-page navigation with an idempotent re-apply routine triggered by navigation events, \textbf{MutationObservers}, and timed retries, plus declarative CSS to prevent flicker.}
+          \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+            \vspace{-8pt}
+
+
+%=============== PAGE 2 ===============
+\newpage
+
+%-----------ACHIEVEMENTS & CERTIFICATIONS---------------
+\section{Achievements \& Certifications}
+    \vspace{-2pt}
+    \vspace{4pt}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Runner-Up -- TCS Tech Day Hackathon 2026}{July 2026}
+{Verifly: AI-Powered Fake Internship Offer Detection}{\href{https://kartikrashmin.me/assets/documents/certificates/tcs-tech-day-runner-up.pdf}{\underline{Certificate}}}
+\resumeItemListStart
+\resumeItem{Built an AI-powered platform that detects fake internship offers using \textbf{LLMs} and \textbf{explainable AI}, within a 90-minute hackathon.}
+\resumeItem{Owned the \textbf{backend} and the \textbf{LLM API integration}.}
+\resumeItemListEnd
+\vspace{-2pt}
+
+\resumeSubheading
+{Claude Code 101}{Claude Academy}
+{Course completion certificate}{\href{https://academy.claude.com/verify/88c869996dd00d27e613d9781c4e73ac}{\underline{Verify credential}}}
+\resumeItemListStart
+\resumeItem{Completed Claude Academy's introductory course on Claude Code, Anthropic's agentic coding tool.}
+\resumeItemListEnd
+\vspace{-2pt}
+
+\resumeSubheading
+{Claude Code in Action}{Claude Academy}
+{Course completion certificate}{\href{https://academy.claude.com/verify/a967c3bae030c54d16d4f2eae8aef13b}{\underline{Verify credential}}}
+\resumeItemListStart
+\resumeItem{Completed Claude Academy's Claude Code in Action course; the credential is publicly verifiable.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+            \vspace{-8pt}
+
+
+%-----------LEADERSHIP-----------
+\section{Leadership \& Activities}
+    \vspace{-2pt}
+    \vspace{4pt}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Computer Society of India (CSI)}{2025 -- Present}
+{Deputy Admin Head}{}
+\resumeItemListStart
+\resumeItem{Collaborated with cross-functional student teams to support chapter activities as part of Admin Team}
+\resumeItem{Managed official documentation, permissions, inventory, and administrative records for the CSI student chapter.}
+\resumeItemListEnd
+\vspace{-2pt}
+
+\resumeSubheading
+{Microsoft Learn Student Club (MLSC)}{2025 -- Present}
+{App Development Associate}{}
+\resumeItemListStart
+\resumeItem{Development of mobile applications for club activities, and event management.}
+\resumeItem{Assisted in planning and organizing technical workshops, seminars, hackathons, and developer-focused events.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\end{document}
