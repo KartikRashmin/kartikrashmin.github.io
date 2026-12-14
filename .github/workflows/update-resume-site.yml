@@ -33,7 +33,6 @@ jobs:
         with:
           working_directory: resume
           root_file: resume.tex
-          extra_packages: "svg simpleicons fontawesome5 titlesec enumitem tabularx marvosym latexsym setspace"
 
       - name: Regenerate site sections and copy PDF
         run: python3 scripts/update_site.py --pdf resume/resume.pdf

@@ -12,6 +12,10 @@
 
 \documentclass[letterpaper,11pt]{article}
 
+% tikz/xcolor load the color package first; pass dvipsnames through
+% beforehand to avoid an option clash in modern TeX Live.
+\PassOptionsToPackage{dvipsnames}{color}
+
 \usepackage{setspace}
 \usepackage{svg}
 \usepackage{tikz}
@@ -19,7 +23,7 @@
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
 \usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
+\usepackage{color}
 \usepackage{simpleicons}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}

@@ -46,7 +46,8 @@ Pushing a change to `resume/resume.tex` triggers
 `.github/workflows/update-resume-site.yml`, which compiles the PDF with
 TeX Live, runs the same script, and commits the updated `index.html` +
 `assets/documents/resume/KartikRashmin.pdf` back to the repo. It can also be
-run manually from the Actions tab (`workflow_dispatch`). Note: the workflow
-is only exercised on the first real push that touches `resume.tex` — if the
-LaTeX compile step fails there (e.g. a missing package), add the package to
-`extra_packages` in the workflow.
+run manually from the Actions tab (`workflow_dispatch`). The compile step
+uses the `texlive-full` Docker image (all packages in `resume.tex` are
+included). Note the `\PassOptionsToPackage{dvipsnames}{color}` near the top
+of `resume.tex`: without it, modern TeX Live fails with an option clash for
+the `color` package (tikz/xcolor load it first).
