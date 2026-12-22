@@ -4,17 +4,8 @@
 % Based off of: https://github.com/sb2nov/resume
 % License : MIT
 %------------------------
-% Source of truth for resume website (kartikrashmin.me).
-% Run scripts/update_site.py after editing -- see README.md.
-% Lines starting with "% website-" tweak only the website, not the PDF:
-%   % website-title: <heading used on the website for the next project>
-%   % website-education-meta: <prefix shown before the education location>
 
 \documentclass[letterpaper,11pt]{article}
-
-% tikz/xcolor load the color package first; pass dvipsnames through
-% beforehand to avoid an option clash in modern TeX Live.
-\PassOptionsToPackage{dvipsnames}{color}
 
 \usepackage{setspace}
 \usepackage{svg}
@@ -23,7 +14,7 @@
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
 \usepackage{marvosym}
-\usepackage{color}
+\usepackage[usenames,dvipsnames]{color}
 \usepackage{simpleicons}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
@@ -136,7 +127,7 @@
 \begin{center}
     {\Huge \scshape Kartik Rashmin} \\ \vspace{1pt}
     Vasai, Maharashtra \\ \vspace{6pt}
-
+    
     \small
 \raisebox{-0.1\height}\faPhone\ +91 96998 73897 ~
 \href{mailto:connect@kartikrashmin.me}
@@ -158,13 +149,12 @@
     \vspace{4pt}
 
   \resumeSubHeadingListStart
-    % website-education-meta: 2024 – 2028, Mumbai University
     \resumeSubheading
       {Vidyavardhini College of Engineering and Technology (VCET)}{Expected: 2028}
-      {Bachelor of Engineering in Computer Engineering $|$ CGPA: 8.11/10}{Vasai, Maharashtra}
+      {Bachelor of Engineering in Computer Engineering $|$ CGPA: 8.18/10}{Vasai, Maharashtra}
           \vspace{1pt}
 
-  \resumeSubHeadingListEnd
+  \resumeSubHeadingListEnd  
 
 
 %-----------TECHNICAL SKILLS-----------
@@ -222,7 +212,6 @@ Claude Code, Codex, GitHub Copilot \\
 
     \resumeSubHeadingListStart
 
-      % website-title: Saefr Photos – Private, Self-hosted Photo Gallery
       \resumeProjectHeading
           {\textbf{Saefr Photos} $|$ \emph{TypeScript, NestJS, PostgreSQL, Redis, BullMQ} $|$ \href{https://github.com/saefr-app/saefr-photos}{\underline{GitHub}} $|$ \href{https://saefr.app}{\underline{Product}} $|$ \href{https://demo.saefr.app}{\underline{Demo}} $|$ \href{https://docs.saefr.app}{\underline{Docs}}}{2026 -- Present}
           \resumeItemListStart
@@ -233,19 +222,19 @@ Claude Code, Codex, GitHub Copilot \\
           \vspace{-12pt}
 
       \resumeProjectHeading
-          {\textbf{Ready Queue} -- \emph{Canteen Ordering \& Management System} $|$ \emph{Java, Spring Boot, React, PostgreSQL} $|$ \href{https://github.com/KartikRashmin/canteen-management}{\underline{GitHub}}}{2026}
+          {\textbf{Ready Q} -- \emph{Canteen Ordering \& Management System} $|$ \emph{Java, Spring Boot, React, PostgreSQL, Docker} $|$ \href{https://github.com/KartikRashmin/Ready-Q}{\underline{GitHub}}}{2026}
           \resumeItemListStart
-            \resumeItem{Built a full-stack canteen ordering system with \textbf{Spring Boot REST APIs} and a \textbf{React} frontend, secured with \textbf{JWT-based authentication} and \textbf{role-based access} for customer and admin roles.}
-            \resumeItem{Implemented \textbf{menu/inventory management} and \textbf{order and queue management}, with \textbf{order tracking} and \textbf{pickup confirmation} so customers can follow an order from placement to collection.}
-            \resumeItem{Designed a \textbf{PostgreSQL} schema for inventory, orders, and payment tracking with relational integrity.}
+            \resumeItem{Built a full-stack canteen ordering system in a \textbf{monorepo} with \textbf{Spring Boot REST APIs} and a \textbf{React} frontend, secured with \textbf{JWT-based authentication} and \textbf{role-based access} for student and admin roles.}
+            \resumeItem{Implemented \textbf{menu/inventory management}, \textbf{live order queue}, and a \textbf{Panelo/shadcn dashboard UI}, with \textbf{real-time order tracking} and \textbf{QR pickup confirmation} so students can follow orders from placement to collection.}
+            \resumeItem{Designed a \textbf{PostgreSQL} schema for inventory, orders, and payments with relational integrity and transactional stock handling.}
           \resumeItemListEnd
           \vspace{-12pt}
 
       \resumeProjectHeading
-    {\textbf{LockedIn Browser Extension} $|
-    \emph{JavaScript, HTML/CSS} $|
-    \href{https://github.com/KartikRashmin/LockedIn-YT}{\underline{GitHub}} $|
-    \href{https://chromewebstore.google.com/detail/ddpdgiidmcljefnhnfpgndbdnimbhdgh?utm_source=item-share-cb}{\underline{Chrome Web Store}} $|
+    {\textbf{LockedIn Browser Extension} $|$ 
+    \emph{JavaScript, HTML/CSS} $|$ 
+    \href{https://github.com/KartikRashmin/LockedIn-YT}{\underline{GitHub}} $|$
+    \href{https://chromewebstore.google.com/detail/ddpdgiidmcljefnhnfpgndbdnimbhdgh?utm_source=item-share-cb}{\underline{Chrome Web Store}} $|$
     \href{https://addons.mozilla.org/en-US/firefox/addon/lockedin-yt/}{\underline{Firefox Add-ons}}
     }{2025 -- Present}
           \resumeItemListStart
@@ -308,6 +297,7 @@ Claude Code, Codex, GitHub Copilot \\
 {Computer Society of India (CSI)}{2025 -- Present}
 {Deputy Admin Head}{}
 \resumeItemListStart
+% TODO: add specifics, e.g. event names, number of events or attendees
 \resumeItem{Collaborated with cross-functional student teams to support chapter activities as part of Admin Team}
 \resumeItem{Managed official documentation, permissions, inventory, and administrative records for the CSI student chapter.}
 \resumeItemListEnd
@@ -317,6 +307,7 @@ Claude Code, Codex, GitHub Copilot \\
 {Microsoft Learn Student Club (MLSC)}{2025 -- Present}
 {App Development Associate}{}
 \resumeItemListStart
+% TODO: add specifics, e.g. app names, tech stack, number of users
 \resumeItem{Development of mobile applications for club activities, and event management.}
 \resumeItem{Assisted in planning and organizing technical workshops, seminars, hackathons, and developer-focused events.}
 \resumeItemListEnd
